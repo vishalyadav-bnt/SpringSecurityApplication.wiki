@@ -18,14 +18,23 @@
 
 # Installation
 >Download: Go to the Terraform Official Website [Terraform.io](https://www.terraform.io/) and download the .zip file for Windows.
+
 >Extract: Unzip the file to a directory (e.g., C:\terraform).
+
 >Add to PATH:
+
 >Open System Properties (Right-click on This PC > Properties > Advanced system settings).
+
 >Click on "Environment Variables".
+
 >Edit the "Path" variable in "System variables".
+
 >Add the path to the Terraform directory (e.g., C:\terraform).
+
 >Verify:
+
 >Open Command Prompt.
+
 >Run terraform --version to check if it’s installed correctly.
 
 
