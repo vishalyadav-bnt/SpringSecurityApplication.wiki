@@ -43,15 +43,24 @@ terraform --version
 ### Resources
 >Definition: Resources represent a single piece of infrastructure (e.g., an EC2 instance, a virtual network).
 
->Configuration: Each resource block in a Terraform configuration describes a single instance of a resource.`resource "aws_instance" "example" {
-  ami           = "ami-0c55b159cbfafe1f0"
-  instance_type = "t2.micro"
-  
-  tags = {
-    Name = "example-instance"
-  }
-}
-`
+>Configuration: Each resource block in a Terraform configuration describes a single instance of a resource.
+
+### Modules:
+>Modules are containers for multiple resources that are used together. They help organize and reuse code.
+
+>You can use modules to encapsulate and manage complex infrastructure setups.
+
+###State:
+>Terraform maintains a state file that maps your configuration to the real-world infrastructure. This file is crucial for tracking resource changes and >ensuring that your infrastructure is up-to-date.
+>The state file can be local or stored remotely (e.g., in AWS S3, Azure Blob Storage).
+
+###Variables:
+>Variables allow you to parameterize your Terraform configurations. You can use variables to make your configurations more flexible and reusable.
+###Output Values:
+>Output values are used to extract information from Terraform resources. You can use outputs to pass information between modules or display values to >users.
+
+###Provisioners:
+>Provisioners are used to execute scripts or commands on your resources after they have been created. They are typically used for configuration >management tasks.
 
 
 
