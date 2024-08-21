@@ -16,7 +16,6 @@ Run cammand to check if it’s installed correctly.<br>
 ``` 
 terraform --version
  ```
-
 ### macOS
 >Install with Homebrew
 
@@ -25,26 +24,20 @@ Open Terminal and run
 brew tap hashicorp/tap
 brew install hashicorp/tap/terraform
 ```
-
 Verify Installation:
-
 ``` 
 terraform --version
  ```
-
 # Basic Concepts
-### Providers
-
+>### Providers
 >Definition: Providers are plugins that Terraform uses to interact with various APIs (e.g., AWS, Azure, Google Cloud).
  Usage: Define the provider in your configuration file to interact with the respective service.
 ```
-
 provider "azurerm" {
   features {}
 }
 ```
-
-### Resources
+>### Resources
 >Definition: Resources represent a single piece of infrastructure (e.g., an EC2 instance, a virtual network).
  Configuration: Each resource block in a Terraform configuration describes a single instance of a resource.
 ```
@@ -53,17 +46,14 @@ resource "azurerm_resource_group" "rg" {
   location = var.location
 }
 ```
-
-### Modules:
+>### Modules:
 >Modules are containers for multiple resources that are used together. They help organize and reuse code.
  You can use modules to encapsulate and manage complex infrastructure setups.
-
-### State:
+>### State:
 >Terraform maintains a state file that maps your configuration to the real-world infrastructure. This file is crucial for tracking resource changes and 
  ensuring that your infrastructure is up-to-date.
  The state file can be local or stored remotely (e.g., in AWS S3, Azure Blob Storage).
-
-### Variables:
+>### Variables:
 >Variables allow you to parameterize your Terraform configurations. You can use variables to make your configurations more flexible and reusable.
 ```
 variable "region" {
@@ -71,7 +61,7 @@ variable "region" {
   default     = "us-west-2"
 }
 ```
-###Output Values:
+>### Output Values:
 >Output values are used to extract information from Terraform resources. You can use outputs to pass information between modules or display values to users.
 ```
 output "resource_group_name" {
@@ -79,10 +69,8 @@ output "resource_group_name" {
   description = "The name of the resource group"
 }
 ```
-
-### Provisioners:
+>### Provisioners:
 >Provisioners are used to execute scripts or commands on your resources after they have been created. They are typically used for configuration management tasks.
-
 # Simple Example Of Creating Resource Group
 ```
 resource "azurerm_resource_group" "rg" { 
@@ -90,20 +78,16 @@ resource "azurerm_resource_group" "rg" {
   location = var.location 
 }
 ```
-
 # Example Workflow
 >Write Configuration: <br>
 Create a .tf file with your infrastructure definitions.<br>
-
 >Initialize:<br>
 Run terraform init to initialize your working directory and download required providers.<br>
 
 >Plan:<br>
 Run terraform plan to create an execution plan and review proposed changes.<br>
-
 >Apply:<br>
 Run terraform apply to apply changes and manage your infrastructure.<br>
-
 >Destroy:<br>
 Run terraform destroy to remove all resources defined in your configuration.<br>
 
@@ -124,8 +108,6 @@ terraform apply
 ```
 terraform destroy
 ```
-
-
 # Resources
 >Terraform Official Documentation (https://developer.hashicorp.com/terraform/docs) <br>
  Terraform Git Repository (https://github.com/hashicorp/terraform)
