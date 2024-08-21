@@ -107,7 +107,7 @@ Run terraform apply to apply changes and manage your infrastructure.<br>
 >Destroy:<br>
 Run terraform destroy to remove all resources defined in your configuration.<br>
 
-# Example Commands
+# Terraform Commands
 > Initialize Terraform Working Directory:
 ```
 terraform init
