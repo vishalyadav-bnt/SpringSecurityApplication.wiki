@@ -83,7 +83,6 @@ resource "azurerm_resource_group" "rg" {
 Create a .tf file with your infrastructure definitions.<br>
 >Initialize:<br>
 Run terraform init to initialize your working directory and download required providers.<br>
-
 >Plan:<br>
 Run terraform plan to create an execution plan and review proposed changes.<br>
 >Apply:<br>
@@ -92,6 +91,10 @@ Run terraform apply to apply changes and manage your infrastructure.<br>
 Run terraform destroy to remove all resources defined in your configuration.<br>
 
 # Terraform Commands
+>To log in to your Azure account using the Azure CLI <br>
+```
+az login
+```
 > Initialize Terraform Working Directory:
 ```
 terraform init
