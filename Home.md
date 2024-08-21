@@ -2,10 +2,14 @@
 Terraform is an open-source Infrastructure as Code (IaC) tool created by HashiCorp that allows you to define, provision, and manage cloud infrastructure using a declarative configuration language. It helps automate the setup and maintenance of infrastructure across various cloud providers and services, ensuring consistency and enabling version control.
 
 # Key Features
-Infrastructure as Code (IaC): Terraform allows you to define infrastructure using code, making it easier to manage, version, and share configurations.
+>Infrastructure as Code (IaC): Terraform allows you to define infrastructure using code, making it easier to manage, version, and share configurations.
+
 Consistency and Reproducibility: With Terraform, you can ensure that the infrastructure is consistent across different environments (development, staging, production) and reproducible, reducing the chances of human error.
+
 Multi-Cloud Management: Terraform supports multiple cloud providers (like AWS, Azure, Google Cloud) and services, enabling you to manage your entire infrastructure from a single configuration file.
+
 Automation: Terraform automates the provisioning and de-provisioning of resources, reducing manual intervention and speeding up the deployment process.
+
 Version Control: Since Terraform configurations are code, they can be versioned using version control systems like Git. This helps in tracking changes, rolling back to previous versions, and collaborating with team members.
 
 
